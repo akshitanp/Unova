@@ -1,0 +1,803 @@
+// Base styles
+
+// Fonts
+body {
+    font-family: 'Sansation', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: $black;
+}
+
+h1 {
+    font-family: 'Inter', sans-serif;
+}
+
+h2, h3, h4, h5, h6 {
+    font-family: 'Sansation', sans-serif;
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 10rem;
+}
+
+// Header
+.site-header {
+    background: $black;
+    padding: 2rem 0;
+    
+    .navbar-brand {
+        display: flex;
+        flex-direction: column;
+        color: $white;
+        text-decoration: none;
+        img{
+            height: 100px;
+        }
+        span{
+            color: #FFFFFF;
+            font-size: 1em;
+            font-family: 'Inter', sans-serif;
+        }
+    }
+
+    .nav-item{
+        display: flex;
+        align-items: center;
+        &:last-child {
+            .nav-link {
+                margin-right: 0;
+            }
+        }
+    }
+    
+    .nav-link {
+        color: $white;
+        text-decoration: none;
+        font-size: 1em;
+        text-transform: uppercase;
+        padding: 0 !important;
+        margin-right: 40px;
+        font-weight: 400;
+        &.contact-btn {
+            border: 1px solid $white;
+            padding: 12px 24px !important;
+            border-radius: 0px;
+            transition: all 0.3s;
+            &:hover{
+                background: $white;
+                color: $black;
+            }
+        }
+    }
+}
+
+// Hero Section
+.hero {
+    background: $black;
+    color: $white;
+    padding: 6rem 0 15rem 0;
+    position: relative;
+    overflow: hidden;
+
+    &-video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        transform: translate(-50%, -50%);
+        object-fit: cover;
+        z-index: 1;
+    }
+    &-content {
+        position: relative;
+        z-index: 2;
+    }
+    &-title {
+        font-size: 7.5rem;
+        font-weight: 900;
+        letter-spacing: -1.28px;
+        margin-bottom: 0;
+    }
+    
+    &-subtitle {
+        font-size: 2.25rem;
+        margin-bottom: 0;
+        font-weight: 400;
+        font-family: 'Inter', sans-serif;
+    }
+    
+    &-text {
+        font-family: 'Inter', sans-serif;
+        font-size: 1.375rem;
+        line-height: 1.6;
+        text-align: center;
+        font-weight: 400;
+        margin: 0;
+        padding: 3.25rem 0 5.938rem 0;
+    }
+    
+    &-buttons {
+        display: flex;
+        gap: 2rem;
+        justify-content: center;
+        
+        .btn-outline-custom {
+            font-family: 'Inter', sans-serif;
+            background: transparent;
+            border: 1px solid $white;
+            color: $white;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            transition: all 0.3s;
+            border-radius: 0.3rem;
+            
+            &:hover {
+                background: $white;
+                color: $black;
+            }
+        }
+        
+        .btn-white-custom {
+            font-family: 'Inter', sans-serif;
+            background: $white;
+            border: none;
+            color: $black;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            transition: all 0.3s;
+            border-radius: 0.3rem;
+            
+            &:hover {
+                opacity: 0.9;
+            }
+        }
+    }
+}
+
+// What We Do
+.what-we-do {
+    padding: 6rem 0;
+    background: $white;
+    &-content{
+        .section-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 3rem;
+            color: $gray;
+            margin-bottom: 0;
+        }
+        
+        .section-title {
+            font-size: 6.25rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            line-height: 1.2;
+        }
+        .focus-tags {
+            font-family: 'Inter', sans-serif;
+            margin-bottom: 1.5rem;
+            border-top: 1px solid $border-gray;
+            border-bottom: 1px solid $border-gray;
+            padding: 2rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            strong {
+                font-size: 1.25rem;
+                flex: 0 0 auto;
+            }
+            p {
+                font-size: 1.25rem;
+                margin-bottom: 0;
+            }
+
+            .tag-wrapper {
+                display: flex;
+                align-items: flex-end;
+                gap: 0.5rem;
+
+                .tag {
+                    display: inline-block;
+                    background: $gray-dark;
+                    color: $white;
+                    text-decoration: none;
+                    padding: 0.75rem 1rem;
+                    font-size: 0.875rem;
+                    text-transform: uppercase;
+                }
+            }
+        }
+        .section-bold {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            line-height: 1.6;
+            font-style: italic;
+        }
+    }
+}
+
+// Our Services
+.our-services {
+    padding: 6rem 0;
+    background: $white;
+
+    .section-label {
+        font-family: 'Inter', sans-serif;
+        font-size: 3rem;
+        color: $gray;
+        margin-bottom: 0;
+    }
+
+    .section-title {
+        font-size: 6.25rem;
+        font-weight: 700;
+        margin-bottom: 2rem;
+        line-height: 1.2;
+    }
+    
+    .services-image-container {
+        position: relative;
+        width: 100%;
+        height: 500px;
+        
+        .service-image {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.3s;
+            text-align: center;
+            &.active {
+                opacity: 1;
+                animation: zoomIn 1.25s ease-in-out forwards;
+            }
+            img{
+                filter: grayscale(100%);
+                width: 100%;
+                height: 100%;
+
+            }
+        }
+        @keyframes zoomIn {
+        from {
+            transform: scale(0.5);
+        }
+        to {
+            transform: scale(1);
+        }
+        }
+    }
+    
+    .accordion-item {
+        border: none;
+        padding: 2.5rem 0rem;
+        position: relative;
+        
+        .accordion-button {
+            background: transparent;
+            border: none;
+            padding: 0 5rem 0 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-direction: row;
+            gap: 1rem;
+            transition: color 0.2s ease, opacity 0.2s ease;
+            
+            &::before {
+                content: '';
+                position: absolute;
+                left: 1rem;
+                top: 50%;
+                transform: translateY(-50%);
+                width: 5px;
+                height: 4.5rem;
+                background: $border-gray;
+                border-radius: 4px;
+                transition: background 0.2s ease, height 0.2s ease;
+            }
+            
+            &:not(.collapsed)::before {
+                background: $gray-dark;
+                height: 4.5rem;
+            }
+            
+            &:not(.collapsed) {
+                background: transparent;
+                color: $black;
+                box-shadow: none;
+            }
+            
+            &:focus {
+                box-shadow: none;
+            }
+            
+            &::after {
+                position: absolute;
+                right: 1rem;
+                width: 2.75rem;
+                height: 2.75rem;
+                border: 1px solid $gray-dark;
+                border-radius: 50%;
+                background: transparent;
+                color: $gray-dark;                
+                content: '+';
+                text-align: center;
+                font-size: 2.25rem;
+                line-height: 1;
+                transition: background 0.2s ease, color 0.2s ease;
+            }
+            
+            &:not(.collapsed)::after {
+                content: '−';
+                background: $gray-dark;
+                color: $white;
+            }
+            
+            &.collapsed {
+                color: $gray;
+                opacity: 0.8;
+            }
+            
+            .service-title {
+                font-size: 2.25rem;
+                font-weight: 700;
+                margin: 0;
+            }
+            
+            .service-subtitle {
+                font-size: 0.875rem;
+                color: #666;
+                margin-top: 0.25rem;
+            }
+            
+            .title-wrapper {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+        .accordion-body {
+            font-family: 'Inter', sans-serif;
+            padding: 0 3rem;
+            font-size: 1.25rem;
+        }
+        
+        .accordion-button[aria-expanded="false"] {
+            color: $gray;
+            opacity: 0.8;
+        }
+        .accordion-button[aria-expanded="true"]::before {
+            background: $gray-dark;
+            height: 4.5rem;
+            top: 0%;
+            transform: translateY(0);
+        }
+    }
+}
+
+// Specializations
+.specializations {
+    padding: 6rem 0;
+    background: $white;
+    
+    .spec-tabs {
+        display: flex;
+        gap: 1rem;
+        background: $light;
+        flex:auto;
+        max-width: -moz-fit-content;
+        max-width: fit-content;
+        padding: 0.75rem;
+        border-radius: 1rem;
+    }
+    .spec-tab {
+        background: transparent;
+        border: 0;
+        color: $black;
+        padding: 0.75rem 1.875rem;
+        cursor: pointer;
+        transition: all 0.3s;
+        border-radius: 1rem;
+        font-weight: 700;
+        font-size: 2rem;
+        
+        &.active {
+            background: $gray-dark;
+            color: $white;
+        }
+    }
+    .section-title {
+        font-size: 6.25rem;
+        font-weight: 700;
+        margin: 2rem 0;
+        line-height: 1.2;
+    }
+    .spec-content {
+        display: none;
+        
+        &.active {
+            display: block;
+        }
+    }
+    
+    .spec-card {
+        background: $white;
+        border: 1px solid #ddd;
+        padding: 2rem;
+        height: 100%;
+        border-radius: 10px;
+        font-family: 'Inter', sans-serif;
+        
+        .spec-icon {
+            margin-bottom: 1.5rem;
+            height: 250px;
+            img{
+                border-radius: 1.25rem;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        }
+        
+        h3 {
+            font-size: 2.875rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            font-size: 1.25rem;
+            color: $black;
+            font-weight: 500;
+        }
+    }
+}
+
+// Why Choose
+.why-choose {
+    padding: 6rem 0;
+    background: $black;
+    color: $white;
+    position: relative;
+    overflow: hidden;
+
+    &-video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        transform: translate(-50%, -50%);
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    &-content{
+        position: relative;
+        z-index: 2;
+        .section-title {
+            color: $white;
+            font-size: 4.5rem;
+            font-weight: 700;
+        }
+        
+        .why-card {
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            font-family: 'Inter', sans-serif;
+            
+            .why-icon {
+                font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+            
+            h3 {
+                font-size: 1.625rem;
+                font-weight: 600;
+                margin-bottom: 1rem;
+            }
+            
+            p {
+                font-size: 1.25rem;
+                line-height: 1.6;
+                font-weight: 400;
+                color: #cccccc
+            }
+        }
+    }
+}
+
+// Partners
+.partners {
+    padding: 6rem 0;
+    background: $black;
+    color: $white;
+    
+    .section-label {
+       font-family: 'Inter', sans-serif;
+        font-size: 3rem;
+        letter-spacing: 2px;
+        color: $gray;
+    }
+    
+    .section-title {
+        color: $white;
+        font-size: 6.5rem;
+        font-weight: 700;
+    }
+
+    ul{
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        li{
+            border-bottom: 1px solid #3F3F3F;
+            padding: 2.5rem 0;
+            &:last-child {
+                border: 0
+            }
+            .partner-text {
+                font-size: 1.25rem;
+                line-height: 1.6;
+                margin: 0;
+                font-family: 'Inter';
+                
+            }
+        }
+    }
+    
+    .partner-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        overflow-y: auto;
+        max-height: 75%;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+    
+    .partner-card {
+        background: $white;
+        color: $black;
+        padding: 2rem;
+        border-radius: 1rem;
+        font-family: 'Inter', sans-serif;
+        
+        .partner-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        h4 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        p {
+            font-size: 1.125rem;
+            color: #4d4d4d;
+            font-weight: 400;
+        }
+    }
+}
+
+// Who We Serve
+.who-we-serve {
+    padding: 6rem 0;
+    background: $black;
+    color: $white;
+    position: relative;
+    overflow: hidden;
+
+    &-video {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        height: auto;
+        transform: translate(-50%, -50%);
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    
+    .section-title {
+        color: $white;
+        font-size: 6.875rem;
+        font-weight: 700;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .serve-card {
+        z-index: 2;
+        background: $black;
+        border: 1px solid $white;
+        overflow: hidden;
+        border-radius: 0.75rem;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 500px;
+        position: relative;
+        &.card-one{
+            background-image: url('../images/candidate-bg.svg');
+        }
+        &.card-two{
+            background-image: url('../images/employer-bg.svg');
+        }
+        &.card-three{
+            background-image: url('../images/institution-bg.svg');
+        }
+        
+        .serve-image {
+            font-family: 'Inter', sans-serif;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            h3 {
+                font-size: 2.5rem;
+                font-weight: 600;
+                margin: 0 0 10px 0;
+            }
+            
+            p {
+                font-size: 1.25rem;
+                margin: 0;
+                font-weight: 500;
+                color: $white
+            }
+        }
+        
+        
+    }
+}
+
+// CTA Section
+.cta-section {
+    padding: 6rem 0;
+    background: $white;
+    
+    .cta-card {
+        border: 2px solid $black;
+        padding: 3rem 2rem;
+        
+        h3 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            font-size: 1.25rem;
+            font-weight: 400;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .cta-link {
+            color: $black;
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            width: max-content;
+            
+            &:hover {
+                opacity: 0.7;
+            }
+        }
+    }
+}
+
+// Footer
+.footer {
+    background: $black;
+    color: $white;
+    padding: 4rem 0 2rem;
+    
+    
+    .footer-brand {
+        display: flex;
+        flex-direction: column;
+        img{
+            height: 50px;
+        }
+        
+        .brand-sub {
+            font-size: 1.125rem;
+            opacity: 0.7;
+            margin-top: 10px;
+            font-family: 'Inter', sans-serif;
+        }
+    }
+    
+    h5 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        margin-bottom: 1rem;
+        font-family: 'Inter', sans-serif;
+        text-transform: uppercase;
+    }
+    
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        
+        li {
+            margin-bottom: 0.5rem;
+            
+            a {
+                color: $white;
+                text-decoration: none;
+                font-size: 1rem;
+                opacity: 0.8;
+                font-weight: 400;
+                
+                &:hover {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+    
+    .footer-bottom {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid #333;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        
+        p {
+            margin: 0;
+            font-size: 1.25rem;
+            opacity: 0.7;
+            font-weight: 400;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .footer-legal {
+            display: flex;
+            gap: 2rem;
+            
+            a {
+                color: $white;
+                text-decoration: none;
+                font-size: 1rem;
+                font-weight: 400;
+                opacity: 0.8;
+                
+                &:hover {
+                    opacity: 1;
+                }
+            }
+        }
+    }
+}

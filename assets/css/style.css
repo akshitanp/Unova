@@ -1,0 +1,1169 @@
+@charset "UTF-8";
+body {
+  font-family: "Sansation", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #000;
+}
+
+h1 {
+  font-family: "Inter", sans-serif;
+}
+
+h2, h3, h4, h5, h6 {
+  font-family: "Sansation", sans-serif;
+}
+
+.container {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 10rem;
+}
+
+.site-header {
+  background: #000;
+  padding: 2rem 0;
+}
+.site-header .navbar-brand {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  text-decoration: none;
+}
+.site-header .navbar-brand img {
+  height: 100px;
+}
+.site-header .navbar-brand span {
+  color: #FFFFFF;
+  font-size: 1em;
+  font-family: "Inter", sans-serif;
+}
+.site-header .nav-item {
+  display: flex;
+  align-items: center;
+}
+.site-header .nav-item:last-child .nav-link {
+  margin-right: 0;
+}
+.site-header .nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1em;
+  text-transform: uppercase;
+  padding: 0 !important;
+  margin-right: 40px;
+  font-weight: 400;
+}
+.site-header .nav-link.contact-btn {
+  border: 1px solid #fff;
+  padding: 12px 24px !important;
+  border-radius: 0px;
+  transition: all 0.3s;
+}
+.site-header .nav-link.contact-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.hero {
+  background: #000;
+  color: #fff;
+  padding: 6rem 0 15rem 0;
+  position: relative;
+  overflow: hidden;
+}
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero-title {
+  font-size: 7.5rem;
+  font-weight: 900;
+  letter-spacing: -1.28px;
+  margin-bottom: 0;
+}
+.hero-subtitle {
+  font-size: 2.25rem;
+  margin-bottom: 0;
+  font-weight: 400;
+  font-family: "Inter", sans-serif;
+}
+.hero-text {
+  font-family: "Inter", sans-serif;
+  font-size: 1.375rem;
+  line-height: 1.6;
+  text-align: center;
+  font-weight: 400;
+  margin: 0;
+  padding: 3.25rem 0 5.938rem 0;
+}
+.hero-buttons {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+.hero-buttons .btn-outline-custom {
+  font-family: "Inter", sans-serif;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  transition: all 0.3s;
+  border-radius: 0.3rem;
+}
+.hero-buttons .btn-outline-custom:hover {
+  background: #fff;
+  color: #000;
+}
+.hero-buttons .btn-white-custom {
+  font-family: "Inter", sans-serif;
+  background: #fff;
+  border: none;
+  color: #000;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  transition: all 0.3s;
+  border-radius: 0.3rem;
+}
+.hero-buttons .btn-white-custom:hover {
+  opacity: 0.9;
+}
+
+.what-we-do {
+  padding: 6rem 0;
+  background: #fff;
+}
+.what-we-do-content .section-label {
+  font-family: "Inter", sans-serif;
+  font-size: 3rem;
+  color: #8B8B8B;
+  margin-bottom: 0;
+}
+.what-we-do-content .section-title {
+  font-size: 6.25rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+.what-we-do-content .focus-tags {
+  font-family: "Inter", sans-serif;
+  margin-bottom: 1.5rem;
+  border-top: 1px solid #E5E5E5;
+  border-bottom: 1px solid #E5E5E5;
+  padding: 2rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.what-we-do-content .focus-tags strong {
+  font-size: 1.25rem;
+  flex: 0 0 auto;
+}
+.what-we-do-content .focus-tags p {
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+.what-we-do-content .focus-tags .tag-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+.what-we-do-content .focus-tags .tag-wrapper .tag {
+  display: inline-block;
+  background: #0F1F3F;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+.what-we-do-content .section-bold {
+  font-family: "Inter", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.our-services {
+  padding: 6rem 0;
+  background: #fff;
+}
+.our-services .section-label {
+  font-family: "Inter", sans-serif;
+  font-size: 3rem;
+  color: #8B8B8B;
+  margin-bottom: 0;
+}
+.our-services .section-title {
+  font-size: 6.25rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+.our-services .services-image-container {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+.our-services .services-image-container .service-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.3s;
+  text-align: center;
+}
+.our-services .services-image-container .service-image.active {
+  opacity: 1;
+  animation: zoomIn 1.25s ease-in-out forwards;
+}
+.our-services .services-image-container .service-image img {
+  filter: grayscale(100%);
+  width: 100%;
+  height: 100%;
+}
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+.our-services .accordion-item {
+  border: none;
+  padding: 2.5rem 0rem;
+  position: relative;
+}
+.our-services .accordion-item .accordion-button {
+  background: transparent;
+  border: none;
+  padding: 0 5rem 0 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  gap: 1rem;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+.our-services .accordion-item .accordion-button::before {
+  content: "";
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 5px;
+  height: 4.5rem;
+  background: #E5E5E5;
+  border-radius: 4px;
+  transition: background 0.2s ease, height 0.2s ease;
+}
+.our-services .accordion-item .accordion-button:not(.collapsed)::before {
+  background: #0F1F3F;
+  height: 4.5rem;
+}
+.our-services .accordion-item .accordion-button:not(.collapsed) {
+  background: transparent;
+  color: #000;
+  box-shadow: none;
+}
+.our-services .accordion-item .accordion-button:focus {
+  box-shadow: none;
+}
+.our-services .accordion-item .accordion-button::after {
+  position: absolute;
+  right: 1rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid #0F1F3F;
+  border-radius: 50%;
+  background: transparent;
+  color: #0F1F3F;
+  content: "+";
+  text-align: center;
+  font-size: 2.25rem;
+  line-height: 1;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.our-services .accordion-item .accordion-button:not(.collapsed)::after {
+  content: "−";
+  background: #0F1F3F;
+  color: #fff;
+}
+.our-services .accordion-item .accordion-button.collapsed {
+  color: #8B8B8B;
+  opacity: 0.8;
+}
+.our-services .accordion-item .accordion-button .service-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+.our-services .accordion-item .accordion-button .service-subtitle {
+  font-size: 0.875rem;
+  color: #666;
+  margin-top: 0.25rem;
+}
+.our-services .accordion-item .accordion-button .title-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.our-services .accordion-item .accordion-body {
+  font-family: "Inter", sans-serif;
+  padding: 0 3rem;
+  font-size: 1.25rem;
+}
+.our-services .accordion-item .accordion-button[aria-expanded=false] {
+  color: #8B8B8B;
+  opacity: 0.8;
+}
+.our-services .accordion-item .accordion-button[aria-expanded=true]::before {
+  background: #0F1F3F;
+  height: 4.5rem;
+  top: 0%;
+  transform: translateY(0);
+}
+
+.specializations {
+  padding: 6rem 0;
+  background: #fff;
+}
+.specializations .spec-tabs {
+  display: flex;
+  gap: 1rem;
+  background: #F6F6F6;
+  flex: auto;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
+  padding: 0.75rem;
+  border-radius: 1rem;
+}
+.specializations .spec-tab {
+  background: transparent;
+  border: 0;
+  color: #000;
+  padding: 0.75rem 1.875rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 1rem;
+  font-weight: 700;
+  font-size: 2rem;
+}
+.specializations .spec-tab.active {
+  background: #0F1F3F;
+  color: #fff;
+}
+.specializations .section-title {
+  font-size: 6.25rem;
+  font-weight: 700;
+  margin: 2rem 0;
+  line-height: 1.2;
+}
+.specializations .spec-content {
+  display: none;
+}
+.specializations .spec-content.active {
+  display: block;
+}
+.specializations .spec-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 2rem;
+  height: 100%;
+  border-radius: 10px;
+  font-family: "Inter", sans-serif;
+}
+.specializations .spec-card .spec-icon {
+  margin-bottom: 1.5rem;
+  height: 250px;
+}
+.specializations .spec-card .spec-icon img {
+  border-radius: 1.25rem;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.specializations .spec-card h3 {
+  font-size: 2.875rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.specializations .spec-card p {
+  font-size: 1.25rem;
+  color: #000;
+  font-weight: 500;
+}
+
+.why-choose {
+  padding: 6rem 0;
+  background: #000;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.why-choose-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: 1;
+}
+.why-choose-content {
+  position: relative;
+  z-index: 2;
+}
+.why-choose-content .section-title {
+  color: #fff;
+  font-size: 4.5rem;
+  font-weight: 700;
+}
+.why-choose-content .why-card {
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-family: "Inter", sans-serif;
+}
+.why-choose-content .why-card .why-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.why-choose-content .why-card h3 {
+  font-size: 1.625rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.why-choose-content .why-card p {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #cccccc;
+}
+
+.partners {
+  padding: 6rem 0;
+  background: #000;
+  color: #fff;
+}
+.partners .section-label {
+  font-family: "Inter", sans-serif;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  color: #8B8B8B;
+}
+.partners .section-title {
+  color: #fff;
+  font-size: 6.5rem;
+  font-weight: 700;
+}
+.partners ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.partners ul li {
+  border-bottom: 1px solid #3F3F3F;
+  padding: 2.5rem 0;
+}
+.partners ul li:last-child {
+  border: 0;
+}
+.partners ul li .partner-text {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  margin: 0;
+  font-family: "Inter";
+}
+.partners .partner-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+  max-height: 75%;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.partners .partner-cards::-webkit-scrollbar {
+  display: none;
+}
+.partners .partner-card {
+  background: #fff;
+  color: #000;
+  padding: 2rem;
+  border-radius: 1rem;
+  font-family: "Inter", sans-serif;
+}
+.partners .partner-card .partner-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.partners .partner-card h4 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-family: "Inter", sans-serif;
+}
+.partners .partner-card p {
+  font-size: 1.125rem;
+  color: #4d4d4d;
+  font-weight: 400;
+}
+
+.who-we-serve {
+  padding: 6rem 0;
+  background: #000;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+.who-we-serve-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+  -o-object-fit: cover;
+     object-fit: cover;
+  z-index: 1;
+}
+.who-we-serve .section-title {
+  color: #fff;
+  font-size: 6.875rem;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+.who-we-serve .serve-card {
+  z-index: 2;
+  background: #000;
+  border: 1px solid #fff;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 500px;
+  position: relative;
+}
+.who-we-serve .serve-card.card-one {
+  background-image: url("../images/candidate-bg.svg");
+}
+.who-we-serve .serve-card.card-two {
+  background-image: url("../images/employer-bg.svg");
+}
+.who-we-serve .serve-card.card-three {
+  background-image: url("../images/institution-bg.svg");
+}
+.who-we-serve .serve-card .serve-image {
+  font-family: "Inter", sans-serif;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000000 100%);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.who-we-serve .serve-card .serve-image h3 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+}
+.who-we-serve .serve-card .serve-image p {
+  font-size: 1.25rem;
+  margin: 0;
+  font-weight: 500;
+  color: #fff;
+}
+
+.cta-section {
+  padding: 6rem 0;
+  background: #fff;
+}
+.cta-section .cta-card {
+  border: 2px solid #000;
+  padding: 3rem 2rem;
+}
+.cta-section .cta-card h3 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.cta-section .cta-card p {
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  font-family: "Inter", sans-serif;
+}
+.cta-section .cta-card .cta-link {
+  color: #000;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  align-items: center;
+  width: -moz-max-content;
+  width: max-content;
+}
+.cta-section .cta-card .cta-link:hover {
+  opacity: 0.7;
+}
+
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 4rem 0 2rem;
+}
+.footer .footer-brand {
+  display: flex;
+  flex-direction: column;
+}
+.footer .footer-brand img {
+  height: 50px;
+}
+.footer .footer-brand .brand-sub {
+  font-size: 1.125rem;
+  opacity: 0.7;
+  margin-top: 10px;
+  font-family: "Inter", sans-serif;
+}
+.footer h5 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  font-family: "Inter", sans-serif;
+  text-transform: uppercase;
+}
+.footer .footer-links {
+  list-style: none;
+  padding: 0;
+}
+.footer .footer-links li {
+  margin-bottom: 0.5rem;
+}
+.footer .footer-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  opacity: 0.8;
+  font-weight: 400;
+}
+.footer .footer-links li a:hover {
+  opacity: 1;
+}
+.footer .footer-bottom {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer .footer-bottom p {
+  margin: 0;
+  font-size: 1.25rem;
+  opacity: 0.7;
+  font-weight: 400;
+  font-family: "Inter", sans-serif;
+}
+.footer .footer-bottom .footer-legal {
+  display: flex;
+  gap: 2rem;
+}
+.footer .footer-bottom .footer-legal a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.8;
+}
+.footer .footer-bottom .footer-legal a:hover {
+  opacity: 1;
+}
+
+@media (max-width: 1680px) {
+  .container {
+    padding: 0 5rem;
+  }
+  .site-header .navbar-brand img {
+    height: 80px;
+  }
+  .site-header .navbar-brand span {
+    font-size: 0.875em;
+  }
+  .hero-title {
+    font-size: 6rem;
+  }
+  .hero-subtitle {
+    font-size: 1.875rem;
+  }
+  .hero-text {
+    font-size: 1.125rem;
+  }
+  .section-title {
+    font-size: 5rem !important;
+  }
+  .section-label {
+    font-size: 2.5rem !important;
+  }
+  .what-we-do-content .focus-tags strong, .what-we-do-content .focus-tags p {
+    font-size: 1rem;
+  }
+  .what-we-do-content .section-bold {
+    font-size: 1rem;
+  }
+  .our-services .accordion-item .accordion-button .service-title {
+    font-size: 1.875rem;
+  }
+  .our-services .accordion-body {
+    font-size: 1rem;
+  }
+  .specializations .spec-tab {
+    font-size: 1.625rem;
+  }
+  .specializations .spec-card h3 {
+    font-size: 2.375rem;
+  }
+  .specializations .spec-card p {
+    font-size: 1rem;
+  }
+  .why-choose-content .section-title {
+    font-size: 3.75rem;
+  }
+  .why-card h3 {
+    font-size: 1.375rem;
+  }
+  .why-card p {
+    font-size: 1rem;
+  }
+  .partners .section-title {
+    font-size: 5.25rem !important;
+  }
+  .partners ul li .partner-text {
+    font-size: 1rem;
+  }
+  .who-we-serve .section-title {
+    font-size: 5.5rem !important;
+  }
+  .who-we-serve .serve-card .serve-image h3 {
+    font-size: 2rem;
+  }
+  .who-we-serve .serve-card .serve-image p {
+    font-size: 1rem;
+  }
+  .cta-section .cta-card h3 {
+    font-size: 2rem;
+  }
+  .cta-section .cta-card p, .cta-section .cta-card .cta-link {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 1440px) {
+  .site-header .navbar-brand img {
+    height: 60px;
+  }
+  .site-header .navbar-brand span {
+    font-size: 0.75em;
+  }
+  .hero-title {
+    font-size: 5rem;
+  }
+  .hero-subtitle {
+    font-size: 1.625rem;
+  }
+  .hero-text {
+    font-size: 1rem;
+  }
+  .section-title {
+    font-size: 4rem !important;
+  }
+  .section-label {
+    font-size: 2.125rem !important;
+  }
+  .what-we-do-content .focus-tags strong, .what-we-do-content .focus-tags p {
+    font-size: 0.938rem;
+  }
+  .what-we-do-content .focus-tags .tag {
+    font-size: 0.75rem;
+  }
+  .what-we-do-content .section-bold {
+    font-size: 0.938rem;
+  }
+  .our-services .services-image-container {
+    height: 380px;
+  }
+  .our-services .accordion-item {
+    padding: 1.875rem 0;
+  }
+  .our-services .accordion-item .accordion-button {
+    padding: 0 3.75rem 0 2.25rem;
+  }
+  .our-services .accordion-item .accordion-button::before {
+    height: 3.75rem;
+  }
+  .our-services .accordion-item .accordion-button:not(.collapsed)::before {
+    height: 3.75rem;
+  }
+  .our-services .accordion-item .accordion-button::after {
+    width: 2.375rem;
+    height: 2.375rem;
+    font-size: 1.875rem;
+  }
+  .our-services .accordion-item .accordion-button .service-title {
+    font-size: 1.625rem;
+  }
+  .our-services .accordion-item .accordion-body {
+    font-size: 0.938rem;
+    padding: 0 2.25rem;
+  }
+  .specializations .spec-tab {
+    font-size: 1.375rem;
+    padding: 0.625rem 1.375rem;
+  }
+  .specializations .spec-card .spec-icon {
+    height: 190px;
+  }
+  .specializations .spec-card h3 {
+    font-size: 2rem;
+  }
+  .specializations .spec-card p {
+    font-size: 0.938rem;
+  }
+  .why-choose-content .section-title {
+    font-size: 3.25rem;
+  }
+  .why-card h3 {
+    font-size: 1.25rem;
+  }
+  .why-card p {
+    font-size: 0.938rem;
+  }
+  .partners .section-title {
+    font-size: 4.5rem !important;
+  }
+  .partners ul li {
+    padding: 1.875rem 0;
+  }
+  .partners ul li .partner-text {
+    font-size: 0.938rem;
+  }
+  .partners .partner-card h4 {
+    font-size: 1.25rem;
+  }
+  .partners .partner-card p {
+    font-size: 0.938rem;
+  }
+  .who-we-serve .section-title {
+    font-size: 4.75rem !important;
+  }
+  .who-we-serve .serve-card {
+    height: 425px;
+  }
+  .who-we-serve .serve-card .serve-image h3 {
+    font-size: 1.875rem;
+  }
+  .who-we-serve .serve-card .serve-image p {
+    font-size: 0.938rem;
+  }
+  .cta-section .cta-card h3 {
+    font-size: 1.875rem;
+  }
+  .cta-section .cta-card p, .cta-section .cta-card .cta-link {
+    font-size: 0.938rem;
+  }
+  .footer h5 {
+    font-size: 1.063rem;
+  }
+  .footer .footer-bottom p {
+    font-size: 1.063rem;
+  }
+}
+@media (max-width: 1320px) {
+  .container {
+    padding: 0 2.5rem;
+  }
+  .hero {
+    padding: 4.5rem 0 11rem 0;
+  }
+  .hero-title {
+    font-size: 4.25rem;
+  }
+  .hero-subtitle {
+    font-size: 1.375rem;
+  }
+  .hero-text {
+    font-size: 0.938rem;
+    padding: 2.25rem 0 4rem 0;
+  }
+  .section-title {
+    font-size: 3.5rem !important;
+  }
+  .section-label {
+    font-size: 1.875rem !important;
+  }
+  .what-we-do, .our-services, .specializations, .why-choose, .partners, .who-we-serve, .cta-section {
+    padding: 4.5rem 0;
+  }
+  .our-services .services-image-container {
+    height: 330px;
+  }
+  .our-services .accordion-item {
+    padding: 1.625rem 0;
+  }
+  .our-services .accordion-item .accordion-button {
+    padding: 0 3.25rem 0 1.875rem;
+  }
+  .our-services .accordion-item .accordion-button::before {
+    height: 3.25rem;
+  }
+  .our-services .accordion-item .accordion-button:not(.collapsed)::before {
+    height: 3.25rem;
+  }
+  .our-services .accordion-item .accordion-button::after {
+    width: 2.125rem;
+    height: 2.125rem;
+    font-size: 1.625rem;
+  }
+  .our-services .accordion-item .accordion-button .service-title {
+    font-size: 1.375rem;
+  }
+  .our-services .accordion-item .accordion-button .service-subtitle {
+    font-size: 0.75rem;
+  }
+  .our-services .accordion-item .accordion-body {
+    padding: 0 1.875rem;
+  }
+  .specializations .spec-tab {
+    font-size: 1.25rem;
+    padding: 0.563rem 1.125rem;
+  }
+  .specializations .spec-card {
+    padding: 1.375rem;
+  }
+  .specializations .spec-card .spec-icon {
+    height: 170px;
+  }
+  .specializations .spec-card h3 {
+    font-size: 1.875rem;
+  }
+  .why-choose-content .section-title {
+    font-size: 3rem;
+  }
+  .partners .section-title {
+    font-size: 4rem !important;
+  }
+  .who-we-serve .section-title {
+    font-size: 4.25rem !important;
+  }
+  .who-we-serve .serve-card {
+    height: 380px;
+  }
+  .cta-section .cta-card {
+    padding: 2.25rem 1.625rem;
+  }
+  .cta-section .cta-card h3 {
+    font-size: 1.75rem;
+  }
+}
+@media (max-width: 1240px) {
+  .container {
+    padding: 0 2rem;
+  }
+  .site-header {
+    padding: 1.375rem 0;
+  }
+  .site-header .navbar-brand img {
+    height: 75px;
+  }
+  .site-header .nav-link {
+    margin-right: 25px;
+    font-size: 0.875rem;
+  }
+  .hero {
+    padding: 3.75rem 0 9rem 0;
+  }
+  .hero-title {
+    font-size: 3.75rem;
+  }
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+  .hero-text {
+    font-size: 0.875rem;
+    padding: 1.875rem 0 3.5rem 0;
+  }
+  .hero-buttons {
+    gap: 1.25rem;
+  }
+  .section-title {
+    font-size: 3rem !important;
+  }
+  .section-label {
+    font-size: 1.75rem !important;
+  }
+  .what-we-do, .our-services, .specializations, .why-choose, .partners, .who-we-serve, .cta-section {
+    padding: 3.75rem 0;
+  }
+  .what-we-do-content .focus-tags {
+    padding: 1.375rem 0;
+  }
+  .what-we-do-content .focus-tags strong, .what-we-do-content .focus-tags p {
+    font-size: 0.875rem;
+  }
+  .what-we-do-content .section-bold {
+    font-size: 0.875rem;
+  }
+  .our-services .services-image-container {
+    height: 280px;
+  }
+  .our-services .accordion-item {
+    padding: 1.375rem 0;
+  }
+  .our-services .accordion-item .accordion-button {
+    padding: 0 2.75rem 0 1.625rem;
+  }
+  .our-services .accordion-item .accordion-button::before {
+    height: 2.875rem;
+    left: 0.625rem;
+  }
+  .our-services .accordion-item .accordion-button:not(.collapsed)::before {
+    height: 2.875rem;
+  }
+  .our-services .accordion-item .accordion-button::after {
+    width: 1.875rem;
+    height: 1.875rem;
+    font-size: 1.375rem;
+    right: 0.625rem;
+  }
+  .our-services .accordion-item .accordion-button .service-title {
+    font-size: 1.25rem;
+  }
+  .our-services .accordion-item .accordion-body {
+    font-size: 0.875rem;
+    padding: 0 1.625rem;
+  }
+  .specializations .spec-tabs {
+    padding: 0.563rem;
+    gap: 0.625rem;
+  }
+  .specializations .spec-tab {
+    font-size: 1.125rem;
+    padding: 0.5rem 0.938rem;
+  }
+  .specializations .section-title {
+    margin: 1.375rem 0;
+  }
+  .specializations .spec-card .spec-icon {
+    height: 150px;
+  }
+  .specializations .spec-card h3 {
+    font-size: 1.75rem;
+  }
+  .specializations .spec-card p {
+    font-size: 0.875rem;
+  }
+  .why-choose-content .section-title {
+    font-size: 2.75rem;
+  }
+  .why-choose-content .why-card {
+    padding: 1.375rem;
+  }
+  .why-choose-content .why-card h3 {
+    font-size: 1.125rem;
+  }
+  .why-choose-content .why-card p {
+    font-size: 0.875rem;
+  }
+  .partners .section-title {
+    font-size: 3.5rem !important;
+  }
+  .partners ul li {
+    padding: 1.625rem 0;
+  }
+  .partners ul li .partner-text {
+    font-size: 0.875rem;
+  }
+  .partners .partner-card {
+    padding: 1.375rem;
+  }
+  .partners .partner-card h4 {
+    font-size: 1.125rem;
+  }
+  .partners .partner-card p {
+    font-size: 0.875rem;
+  }
+  .who-we-serve .section-title {
+    font-size: 3.75rem !important;
+  }
+  .who-we-serve .serve-card {
+    height: 330px;
+  }
+  .who-we-serve .serve-card .serve-image {
+    height: 190px;
+    padding: 1.125rem;
+  }
+  .who-we-serve .serve-card .serve-image h3 {
+    font-size: 1.625rem;
+  }
+  .who-we-serve .serve-card .serve-image p {
+    font-size: 0.875rem;
+  }
+  .cta-section .cta-card {
+    padding: 1.875rem 1.375rem;
+  }
+  .cta-section .cta-card h3 {
+    font-size: 1.625rem;
+  }
+  .cta-section .cta-card p, .cta-section .cta-card .cta-link {
+    font-size: 0.875rem;
+  }
+  .footer {
+    padding: 2.75rem 0 1.375rem;
+  }
+  .footer .footer-brand img {
+    height: 38px;
+  }
+  .footer h5 {
+    font-size: 0.938rem;
+  }
+  .footer .footer-links li a {
+    font-size: 0.875rem;
+  }
+  .footer .footer-bottom {
+    margin-top: 1.875rem;
+    padding-top: 1.375rem;
+  }
+  .footer .footer-bottom p {
+    font-size: 0.938rem;
+  }
+}/*# sourceMappingURL=style.css.map */
